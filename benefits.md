@@ -55,13 +55,14 @@ Here are the high-level benefits of the plan (pulled from the [Summary of Benefi
 
 ### Dental
 
-Dental insurance is provided through Anthem Dental Prime, which can be managed at [anthem.com](http://www.anthem.com).
+Dental insurance is provided through United Concordia (Concordia Flex Option III, Advantage Plus network) via the Pittsburgh Technology Council, which can be managed at [unitedconcordia.com](https://www.unitedconcordia.com).
 
-- Annual deductible: \$50
+- Annual deductible: \$25 per person (does not apply to preventive and diagnostic services or orthodontics)
 - 100% coverage for preventive, diagnostic, and sealants
 - 80% coverage for basic restorative, oral surgery, etc.
 - 50% coverage for major restorative, crowns, bridges, etc.
-- \$1,000 annual coverage maximum
+- \$1,500 calendar year maximum per person (preventive, diagnostic, and orthodontic services do not count toward it)
+- 50% coverage for orthodontics for dependent children up to age 19, with a \$50 annual deductible and an \$800 lifetime maximum
 
 ### Vision
 
